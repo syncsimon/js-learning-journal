@@ -8,3 +8,5 @@ for(let i = 0; i<numbers.length;i++){
 }
 
 console.log(sum);
+
+//hence sum of arrays is 100
