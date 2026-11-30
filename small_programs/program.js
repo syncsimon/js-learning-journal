@@ -21,4 +21,3 @@ const users = [
 // Valid users: 3
 // Invalid users: 2
 
-const validNames = ["simon","rana"];
