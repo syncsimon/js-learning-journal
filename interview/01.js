@@ -18,7 +18,9 @@
 
 
 //
-const arr = [10, 20, 30, 40, 50];
-const result = arr.splice(1, 2, 99, 100);
-console.log(`Result : ${result}`);
-console.log(`Array : ${arr}`);
+// const arr = [10, 20, 30, 40, 50];
+// const result = arr.splice(1, 2, 99, 100);
+// console.log(`Result : ${result}`);
+// console.log(`Array : ${arr}`);
+
+const arr = [1,2,3,4];
