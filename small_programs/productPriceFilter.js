@@ -20,5 +20,7 @@ for(let i = 0; i<newArr.length ; i++){
 
 console.log(count);
 
-console.log();
+// console.log();
 
+
+console.log(produts)
