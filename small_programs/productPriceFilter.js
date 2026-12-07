@@ -18,9 +18,13 @@ for(let i = 0; i<newArr.length ; i++){
     count += 1
 }
 
-console.log(count);
 
 // console.log();
 
 
-console.log(produts)
+}
+console.log(newArr);
+// console.log(newArr.length);
+let count = 0;
+for(let i = 0; i<newArr.length ; i++){
+    count += 1
