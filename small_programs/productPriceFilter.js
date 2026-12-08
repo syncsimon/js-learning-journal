@@ -19,12 +19,6 @@ for(let i = 0; i<newArr.length ; i++){
 }
 
 
-// console.log();
 
 
-}
-console.log(newArr);
-// console.log(newArr.length);
-let count = 0;
-for(let i = 0; i<newArr.length ; i++){
-    count += 1
+
