@@ -11,6 +11,7 @@ for(let i = 0; i<products.length; i++){
         newArr.push(products[i])
     }
 }
+
 console.log(newArr);
 // console.log(newArr.length);
 let count = 0;
