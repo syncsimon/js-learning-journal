@@ -10,3 +10,6 @@ console.log(count);
 
 
 let totalSum = 0;
+
+
+let arr = ["name" , "age" , "bloddgruoup"];
