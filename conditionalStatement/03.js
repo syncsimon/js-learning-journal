@@ -13,3 +13,7 @@ let totalSum = 0;
 
 
 let arr = ["name" , "age" , "bloddgruoup"];
+
+
+
+let gems = ["pink","red","yellow"];
